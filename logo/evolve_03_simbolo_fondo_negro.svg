@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" width="360" height="260" role="img" aria-label="EVOLVE 2027 Símbolo">
+  <defs>
+    <linearGradient id="metalTop" x1="0%" y1="0%" x2="100%" y2="25%">
+      <stop offset="0%" stop-color="#B9C4CD"/>
+      <stop offset="32%" stop-color="#F2F6F9"/>
+      <stop offset="68%" stop-color="#D4DCE3"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="metalMid" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5B656E"/>
+      <stop offset="28%" stop-color="#BAC5CE"/>
+      <stop offset="62%" stop-color="#EDF2F6"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="metalWord" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="48%" stop-color="#DCE3E9"/>
+      <stop offset="76%" stop-color="#A8B3BC"/>
+      <stop offset="100%" stop-color="#DCE3E9"/>
+    </linearGradient>
+    <linearGradient id="aquaBar" x1="0%" y1="50%" x2="100%" y2="20%">
+      <stop offset="0%" stop-color="#0C8F8A"/>
+      <stop offset="48%" stop-color="#19E0D4"/>
+      <stop offset="86%" stop-color="#6BFFF3"/>
+      <stop offset="100%" stop-color="#2CE8DB"/>
+    </linearGradient>
+    <linearGradient id="aquaSwooshLeft" x1="0%" y1="90%" x2="100%" y2="10%">
+      <stop offset="0%" stop-color="#15E8DC" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#20F2E5" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#9CFFF7" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#12C7BD" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="aquaSwooshRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#54FFF2" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#1DE6DA" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#0E8F89" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lineFadeL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1DDCD2" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#3AF8EC" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="lineFadeR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3AF8EC" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#1DDCD2" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="vertDiv" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C8D3DC" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#2CE8DB" stop-opacity="0.25"/>
+    </linearGradient>
+    <filter id="aquaGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+</defs>
+  <rect width="100%" height="100%" fill="#000000"/>
+  <g transform="translate(26, 22) scale(1.20)">
+    
+    <!-- Back orbital arc (upper right to lower right) -->
+    <path d="M 192 27 C 228 16, 250 23, 249 41 C 248 59, 232 82, 206 105 C 227 81, 241 59, 242 44 C 243 29, 224 23, 192 31 Z"
+          fill="url(#aquaSwooshRight)" filter="url(#softGlow)"/>
+    <!-- Bottom glowing aqua bar + ambient aura -->
+    <path d="M 96 124 L 181 124 L 160 152 L 73 152 Z" fill="#17DFD3" opacity="0.38" filter="url(#aquaGlow)"/>
+    <path d="M 96 124 L 181 124 L 160 152 L 73 152 Z" fill="url(#aquaBar)"/>
+    <path d="M 96 124 L 181 124 L 178 128 L 93 128 Z" fill="#B5FFF9" opacity="0.6"/>
+    <!-- Middle swept metallic blade (curves from lower-left tip up and right) -->
+    <path d="M 41 162 C 58 124, 74 96, 89 83 C 102 72, 118 69, 144 69 L 175 69 L 154 96 L 122 96 C 102 96, 94 100, 86 112 C 74 128, 60 147, 41 162 Z"
+          fill="url(#metalMid)"/>
+    <!-- Subtle inner aqua reflection on middle blade -->
+    <path d="M 73 98 C 88 79, 108 72, 134 71 L 146 71 C 118 75, 98 83, 81 102 Z"
+          fill="#2BF5E9" opacity="0.55" filter="url(#softGlow)"/>
+    <!-- Top swept metallic blade -->
+    <path d="M 59 95 C 76 58, 92 34, 106 23 C 119 13, 135 12, 165 12 L 211 12 L 188 41 L 141 41 C 119 41, 107 44, 96 56 C 84 68, 72 82, 59 95 Z"
+          fill="url(#metalTop)"/>
+    <!-- Front orbital swoosh arc (sweeps across left-middle blade down to bottom-left tip) -->
+    <path d="M 103 72 C 62 92, 29 116, 15 137 C 6 151, 9 166, 22 172 C 33 177, 50 175, 68 167 C 46 173, 29 172, 21 165 C 14 159, 15 147, 24 134 C 37 115, 68 92, 103 72 Z"
+          fill="url(#aquaSwooshLeft)" filter="url(#softGlow)"/>
+    <!-- Crisp bright front-edge glint on swoosh -->
+    <path d="M 96 75 C 60 95, 30 118, 17 138 C 11 147, 11 157, 16 163"
+          stroke="#C2FFFA" stroke-width="1.6" stroke-linecap="round" fill="none" opacity="0.88"/>
+
+  </g>
+</svg>
